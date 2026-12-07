@@ -26,7 +26,9 @@ class MidiParser extends EventEmitter {
             
             // Handle SysEx messages
             if (statusByte === 0xf0) {
-                this.parseSysEx()
+                if (!this.parseSysEx()) {
+                    break // Incomplete SysEx: wait for the rest in the next packet
+                }
                 continue
             }
             
@@ -92,6 +94,7 @@ class MidiParser extends EventEmitter {
 
     /**
      * Parse System Exclusive message
+     * @returns {boolean} false if the message is not complete yet (nothing consumed)
      */
     parseSysEx() {
         // Find end of SysEx (0xF7)
@@ -99,7 +102,7 @@ class MidiParser extends EventEmitter {
         
         if (endIndex === -1) {
             // SysEx not complete yet, wait for more data
-            return
+            return false
         }
         
         // Extract complete SysEx message including 0xF0 and 0xF7
@@ -118,6 +121,7 @@ class MidiParser extends EventEmitter {
             raw: sysexMessage,
             data: sysexMessage.slice(1, -1)
         })
+        return true
     }
 
     /**
