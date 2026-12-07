@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [2.0.4] - 2026-12-07
+## [2.1.0] - 2026-12-07
 
 ### Added
 
@@ -34,6 +34,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - UFx card support for dLive systems: stereo send/return mutes, faders and send levels, global key and scale, and per-unit parameter, key and scale controls.
 - MIDI channel configuration for the dLive system (N) and individual UFx units (M).
 
-[Unreleased]: https://github.com/bitfocus/companion-module-allenheath-dlive-ilive/compare/v2.0.4...HEAD
-[2.0.4]: https://github.com/bitfocus/companion-module-allenheath-dlive-ilive/compare/v2.0.3...v2.0.4
+[Unreleased]: https://github.com/bitfocus/companion-module-allenheath-dlive-ilive/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/bitfocus/companion-module-allenheath-dlive-ilive/compare/v2.0.3...v2.1.0
 [2.0.3]: https://github.com/bitfocus/companion-module-allenheath-dlive-ilive/releases/tag/v2.0.3
